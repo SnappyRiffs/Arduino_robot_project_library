@@ -1,0 +1,3 @@
+Arduino_constants    KEYWORD1
+Display              KEYWORD2
+TouchDetector        KEYWORD2
